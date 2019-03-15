@@ -11,3 +11,6 @@
 10. Hashtable
 11. Iterator and ListIterator
 12. Comparable and Comparator
+
+# Collection Hierarchy
+![](https://github.com/siddhpatil6/DataStructure/blob/master/CollectionHierarchy.png)
