@@ -115,7 +115,7 @@ Contains O(n)
 SLOW: Same reason as above, we need to iterate all the values in order to find the one we are looking for . But it will be 0(1) if the value we are looking for is the first value in the arrayList
 Remove	 O(n)	SLOW: Again we need to iterate the whole arrayList to find the value we want to remove.
  
-Question: Are arrayLists thread safe ?If not then how can we make it thread safe?
+### Are arrayLists thread safe ?If not then how can we make it thread safe?
 ArrayList are non- synchronized and therefore are not suited for multithreading environments.
 
 But There are two ways to synchronize an ArrayList explicitly:
