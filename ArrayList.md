@@ -33,3 +33,8 @@ class ArrayListz{
  }  
 }  
 ```
+Peroformance 👍 
+### Big' O' values for our CustomArrayList functions are:
+* Get O(1)		
+* Add O(1)	
+* remove O(1)
