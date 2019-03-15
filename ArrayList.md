@@ -66,6 +66,8 @@ Once Iteration begins because Iterator is operating on a separate copy of ArrayL
  
 ### How to get sublist from ArrayList in Java?
 Answer: We can get a list of elements by using subList() method. This would be very helpful in case of a sorted list.    
+
+
 ###: How do you increase the current capacity of an ArrayList?
 The capacity of an ArrayList is automatically increased when we try to add more elements than the current capacity. However, to manually increase the current capacity, the ensureCapacity() method is used.    
 Question: What is the difference between length() of array and size() of ArrayList methods?
@@ -91,6 +93,7 @@ list.ensureCapacity(20);
 //Now 'list' can hold 20 elements.
 }
 ```
+
 ### While passing an ArrayList to a method or returning an ArrayList from a method, when is it considered to be a security violation? How to fix this problem?
 
 When one passes the array to a method, if array is assigned to the member variable directly without making a copy of it. It could lead to a scenario that the original array when changed by the caller will also end up changing the array passed to the method.   
